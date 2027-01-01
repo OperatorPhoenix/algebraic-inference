@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'Algebraic Inference (algebraic-inference): Scaling-Safe Multi-Chart Certified Routing, E8 Quantization,
+  and Rational Activations'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/algebraic-inference
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/algebraic-inference/blob/main/LICENSE
+abstract: Standalone Lean 4 and Python certified-inference package providing exponent-factored multi-chart
+  linear routing immune to subnormal underflow and overflow (`OUT_OF_ATLAS` exact fallback with zero silent
+  winner errors), zero-codebook E8 root-lattice quantization, and rational Pade activation enclosures.
+keywords:
+- algebraic-inference
+- certified-inference
+- e8-lattice
+- quantization
+- floating-point-safety
+- lean4
+references:
+- type: report
+  title: 'P04A: Algebraic Geometry of Hybrid Sequence Architectures, Spectral-Norm Optimization, and Scaling-Safe
+    Multi-Chart Certified Inference'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/specialized/P04A_sequence_architecture_and_optimization.md

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algebraic-inference"
+version = "0.1.6"
+description = "Zero-Transcendental E8+Padé Algebraic Transformers, Certified Multi-Chart Compilation, Zero-Silent-Error OUT_OF_ATLAS Inference & Speculative Rollout Coupling"
+readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "Phoenix"}]
+dependencies = ["numpy>=1.24", "verification-kernel>=0.1.6,<0.2"]
+
+[project.scripts]
+algebraic-inference = "algebraic_inference.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/algebraic-inference"
+Repository = "https://github.com/OperatorPhoenix/algebraic-inference"
+Issues = "https://github.com/OperatorPhoenix/algebraic-inference/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.c", "*.h", "*.json", "*.html", "*.css", "*.js", "*.ico", "*.csv", "*.jsonl", "*.md", "*.txt"]
